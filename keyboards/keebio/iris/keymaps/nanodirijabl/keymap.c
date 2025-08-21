@@ -112,6 +112,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
   return true;
 }
 
+// TODO Review this func. Maybe rebind encoder to something more practical
 bool encoder_update_user(uint8_t index, bool clockwise) {
     if (index == 0) {
         if (clockwise) {
@@ -129,4 +130,3 @@ bool encoder_update_user(uint8_t index, bool clockwise) {
     }
     return false;
 }
-
